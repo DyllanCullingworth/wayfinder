@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "tao-teh-king-legge",
+    "name": "The Tao Teh King",
+    "author": "Laozi",
+    "work_title": "The Tao Teh King",
+    "description": "James Legge's public-domain translation of the Tao Te Ching.",
+    "tradition": "Taoist",
+    "source_url": "https://www.gutenberg.org/ebooks/216"
+  },
+  {
+    "slug": "zhuang-tzu-giles",
+    "name": "Chuang Tzu",
+    "author": "Zhuangzi",
+    "work_title": "Chuang Tzu: Mystic, Moralist, and Social Reformer",
+    "description": "Herbert Giles' public-domain rendering of selected Zhuangzi passages.",
+    "tradition": "Taoist",
+    "source_url": "https://www.gutenberg.org/ebooks/59709"
+  },
+  {
+    "slug": "marcus-aurelius-long",
+    "name": "Thoughts of Marcus Aurelius",
+    "author": "Marcus Aurelius",
+    "work_title": "Thoughts of Marcus Aurelius",
+    "description": "George Long's public-domain translation of Marcus Aurelius.",
+    "tradition": "Stoic",
+    "source_url": "https://www.gutenberg.org/ebooks/6920"
+  },
+  {
+    "slug": "epictetus-long",
+    "name": "Discourses of Epictetus",
+    "author": "Epictetus",
+    "work_title": "A Selection from the Discourses of Epictetus",
+    "description": "George Long's public-domain translation of Epictetus.",
+    "tradition": "Stoic",
+    "source_url": "https://www.gutenberg.org/ebooks/10661"
+  },
+  {
+    "slug": "seneca-stewart",
+    "name": "Seneca Dialogues",
+    "author": "Seneca",
+    "work_title": "Minor Dialogues, Together With the Dialogue on Clemency",
+    "description": "Aubrey Stewart's public-domain translation of Seneca.",
+    "tradition": "Stoic",
+    "source_url": "https://www.gutenberg.org/ebooks/64576"
+  },
+  {
+    "slug": "religion-of-the-samurai-nukariya",
+    "name": "The Religion of the Samurai",
+    "author": "Kaiten Nukariya",
+    "work_title": "The Religion of the Samurai",
+    "description": "A public-domain early Zen overview that preserves older Zen sayings and formulas.",
+    "tradition": "Zen",
+    "source_url": "https://www.gutenberg.org/ebooks/5173"
+  }
+]

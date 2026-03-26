@@ -1,0 +1,14 @@
+[
+  { "from_slug": "water-benefits-all", "to_slug": "spring-comes-grass-grows", "relationship_type": "related", "sort_order": 1 },
+  { "from_slug": "muddy-water-settles", "to_slug": "fasting-of-the-mind", "relationship_type": "deeper", "sort_order": 1 },
+  { "from_slug": "tiptoe-not-steady", "to_slug": "when-hungry-eat", "relationship_type": "related", "sort_order": 1 },
+  { "from_slug": "knowing-not-know", "to_slug": "fish-trap-meaning", "relationship_type": "related", "sort_order": 1 },
+  { "from_slug": "soft-overcomes-hard", "to_slug": "obstacle-becomes-way", "relationship_type": "contrast", "sort_order": 1 },
+  { "from_slug": "empty-boat", "to_slug": "disturbed-by-opinions", "relationship_type": "related", "sort_order": 1 },
+  { "from_slug": "usefulness-of-useless", "to_slug": "craving-more-is-poverty", "relationship_type": "contrast", "sort_order": 1 },
+  { "from_slug": "perfect-man-no-self", "to_slug": "actor-in-drama", "relationship_type": "contrast", "sort_order": 1 },
+  { "from_slug": "mind-not-outside-events", "to_slug": "suffer-more-in-imagination", "relationship_type": "related", "sort_order": 1 },
+  { "from_slug": "wish-things-as-they-happen", "to_slug": "great-way-no-preferences", "relationship_type": "related", "sort_order": 1 },
+  { "from_slug": "see-into-your-own-nature", "to_slug": "special-transmission", "relationship_type": "deeper", "sort_order": 1 },
+  { "from_slug": "mind-moves", "to_slug": "disturbed-by-opinions", "relationship_type": "same_mood", "sort_order": 1 }
+]

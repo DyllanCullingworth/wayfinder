@@ -1,0 +1,1041 @@
+{
+  "sources": [
+    {
+      "slug": "tao-teh-king-legge",
+      "name": "The Tao Teh King",
+      "author": "Laozi",
+      "work_title": "The Tao Teh King",
+      "description": "James Legge's public-domain translation of the Tao Te Ching.",
+      "tradition": "Taoist",
+      "source_url": "https://www.gutenberg.org/ebooks/216"
+    },
+    {
+      "slug": "zhuang-tzu-giles",
+      "name": "Chuang Tzu",
+      "author": "Zhuangzi",
+      "work_title": "Chuang Tzu: Mystic, Moralist, and Social Reformer",
+      "description": "Herbert Giles' public-domain rendering of selected Zhuangzi passages.",
+      "tradition": "Taoist",
+      "source_url": "https://www.gutenberg.org/ebooks/59709"
+    },
+    {
+      "slug": "marcus-aurelius-long",
+      "name": "Thoughts of Marcus Aurelius",
+      "author": "Marcus Aurelius",
+      "work_title": "Thoughts of Marcus Aurelius",
+      "description": "George Long's public-domain translation of Marcus Aurelius.",
+      "tradition": "Stoic",
+      "source_url": "https://www.gutenberg.org/ebooks/6920"
+    },
+    {
+      "slug": "epictetus-long",
+      "name": "Discourses of Epictetus",
+      "author": "Epictetus",
+      "work_title": "A Selection from the Discourses of Epictetus",
+      "description": "George Long's public-domain translation of Epictetus.",
+      "tradition": "Stoic",
+      "source_url": "https://www.gutenberg.org/ebooks/10661"
+    },
+    {
+      "slug": "seneca-stewart",
+      "name": "Seneca Dialogues",
+      "author": "Seneca",
+      "work_title": "Minor Dialogues, Together With the Dialogue on Clemency",
+      "description": "Aubrey Stewart's public-domain translation of Seneca.",
+      "tradition": "Stoic",
+      "source_url": "https://www.gutenberg.org/ebooks/64576"
+    },
+    {
+      "slug": "religion-of-the-samurai-nukariya",
+      "name": "The Religion of the Samurai",
+      "author": "Kaiten Nukariya",
+      "work_title": "The Religion of the Samurai",
+      "description": "A public-domain early Zen overview that preserves older Zen sayings and formulas.",
+      "tradition": "Zen",
+      "source_url": "https://www.gutenberg.org/ebooks/5173"
+    }
+  ],
+  "tags": [
+    {
+      "name": "presence",
+      "tag_type": "theme"
+    },
+    {
+      "name": "surrender",
+      "tag_type": "theme"
+    },
+    {
+      "name": "stillness",
+      "tag_type": "theme"
+    },
+    {
+      "name": "action",
+      "tag_type": "theme"
+    },
+    {
+      "name": "trust",
+      "tag_type": "theme"
+    },
+    {
+      "name": "impermanence",
+      "tag_type": "theme"
+    },
+    {
+      "name": "identity",
+      "tag_type": "theme"
+    },
+    {
+      "name": "paradox",
+      "tag_type": "theme"
+    },
+    {
+      "name": "discipline",
+      "tag_type": "theme"
+    },
+    {
+      "name": "compassion",
+      "tag_type": "theme"
+    },
+    {
+      "name": "fear",
+      "tag_type": "theme"
+    },
+    {
+      "name": "grief",
+      "tag_type": "theme"
+    },
+    {
+      "name": "clarity",
+      "tag_type": "theme"
+    },
+    {
+      "name": "balance",
+      "tag_type": "theme"
+    },
+    {
+      "name": "simplicity",
+      "tag_type": "theme"
+    },
+    {
+      "name": "overwhelmed",
+      "tag_type": "mood"
+    },
+    {
+      "name": "anxious",
+      "tag_type": "mood"
+    },
+    {
+      "name": "stuck",
+      "tag_type": "mood"
+    },
+    {
+      "name": "restless",
+      "tag_type": "mood"
+    },
+    {
+      "name": "disconnected",
+      "tag_type": "mood"
+    },
+    {
+      "name": "confused",
+      "tag_type": "mood"
+    },
+    {
+      "name": "angry",
+      "tag_type": "mood"
+    },
+    {
+      "name": "grieving",
+      "tag_type": "mood"
+    },
+    {
+      "name": "tense",
+      "tag_type": "mood"
+    },
+    {
+      "name": "searching",
+      "tag_type": "mood"
+    },
+    {
+      "name": "tired",
+      "tag_type": "mood"
+    },
+    {
+      "name": "lonely",
+      "tag_type": "mood"
+    },
+    {
+      "name": "gentle",
+      "tag_type": "tone"
+    },
+    {
+      "name": "direct",
+      "tag_type": "tone"
+    },
+    {
+      "name": "spacious",
+      "tag_type": "tone"
+    },
+    {
+      "name": "practical",
+      "tag_type": "tone"
+    },
+    {
+      "name": "poetic",
+      "tag_type": "tone"
+    },
+    {
+      "name": "grounding",
+      "tag_type": "tone"
+    },
+    {
+      "name": "challenging",
+      "tag_type": "tone"
+    },
+    {
+      "name": "breathe",
+      "tag_type": "practice"
+    },
+    {
+      "name": "pause",
+      "tag_type": "practice"
+    },
+    {
+      "name": "soften",
+      "tag_type": "practice"
+    },
+    {
+      "name": "observe",
+      "tag_type": "practice"
+    },
+    {
+      "name": "unclench",
+      "tag_type": "practice"
+    },
+    {
+      "name": "simplify",
+      "tag_type": "practice"
+    },
+    {
+      "name": "quick",
+      "tag_type": "depth"
+    },
+    {
+      "name": "balanced",
+      "tag_type": "depth"
+    },
+    {
+      "name": "deep",
+      "tag_type": "depth"
+    }
+  ],
+  "teachings": [
+    {
+      "slug": "water-benefits-all",
+      "source_slug": "tao-teh-king-legge",
+      "title": "Water Goes Low",
+      "content": "The highest excellence is like that of water. The excellence of water appears in its benefiting all things, and in its occupying, without striving, the low place which all men dislike.",
+      "content_type": "passage",
+      "interpretation": "You may not need to push upward right now. Quiet usefulness can be enough.",
+      "reflection_question": "Where would it help to stop proving yourself and simply be of use?",
+      "practice_prompt": "Relax your shoulders and do the next small helpful thing.",
+      "length_label": "medium",
+      "difficulty_level": "gentle",
+      "tag_names": [
+        "compassion",
+        "balance",
+        "simplicity",
+        "overwhelmed",
+        "gentle",
+        "grounding",
+        "soften",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "muddy-water-settles",
+      "source_slug": "tao-teh-king-legge",
+      "title": "Let the Water Clear",
+      "content": "Who can make the muddy water clear? Let it be still, and it will gradually become clear.",
+      "content_type": "quote",
+      "interpretation": "Clarity may come from less interference, not more effort.",
+      "reflection_question": "What answer are you chasing that may need quiet more than force?",
+      "practice_prompt": "Sit still for one minute and do not solve anything.",
+      "length_label": "short",
+      "difficulty_level": "gentle",
+      "tag_names": [
+        "stillness",
+        "clarity",
+        "presence",
+        "confused",
+        "restless",
+        "spacious",
+        "pause",
+        "quick"
+      ]
+    },
+    {
+      "slug": "tiptoe-not-steady",
+      "source_slug": "tao-teh-king-legge",
+      "title": "Unforced Standing",
+      "content": "He who stands on tiptoe does not stand firm; he who stretches his legs does not walk easily.",
+      "content_type": "aphorism",
+      "interpretation": "Strain can look like progress while actually making you less stable.",
+      "reflection_question": "Where are you overreaching in a way that costs steadiness?",
+      "practice_prompt": "Plant both feet and lengthen one slow exhale.",
+      "length_label": "short",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "balance",
+        "discipline",
+        "simplicity",
+        "tense",
+        "stuck",
+        "direct",
+        "grounding",
+        "unclench",
+        "quick"
+      ]
+    },
+    {
+      "slug": "knowing-not-know",
+      "source_slug": "tao-teh-king-legge",
+      "title": "The Honest Limit",
+      "content": "To know and yet think that we do not know is the highest attainment; not to know and yet think that we do know is a disease.",
+      "content_type": "aphorism",
+      "interpretation": "Honesty about uncertainty is cleaner than fake certainty.",
+      "reflection_question": "What would become lighter if you admitted you do not know yet?",
+      "practice_prompt": "Say quietly: I do not know yet, and that is okay for today.",
+      "length_label": "short",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "clarity",
+        "identity",
+        "simplicity",
+        "confused",
+        "searching",
+        "direct",
+        "observe",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "soft-overcomes-hard",
+      "source_slug": "tao-teh-king-legge",
+      "title": "Soft Is Not Weak",
+      "content": "The soft overcomes the hard; the weak overcomes the strong.",
+      "content_type": "aphorism",
+      "interpretation": "Gentleness can be a wiser form of strength than force.",
+      "reflection_question": "Where could softness be more effective than pressure right now?",
+      "practice_prompt": "Unclench your jaw and soften the muscles around your eyes.",
+      "length_label": "short",
+      "difficulty_level": "gentle",
+      "tag_names": [
+        "surrender",
+        "trust",
+        "compassion",
+        "angry",
+        "tense",
+        "gentle",
+        "soften",
+        "quick"
+      ]
+    },
+    {
+      "slug": "tao-never-strives",
+      "source_slug": "tao-teh-king-legge",
+      "title": "Without Striving",
+      "content": "The Tao never does, and yet there is nothing which it does not do.",
+      "content_type": "aphorism",
+      "interpretation": "Not everything valuable comes from pushing. Some things come from alignment.",
+      "reflection_question": "What are you trying to force that may need a simpler, cleaner move?",
+      "practice_prompt": "For the next two minutes, do one thing slowly instead of three things fast.",
+      "length_label": "short",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "surrender",
+        "action",
+        "paradox",
+        "overwhelmed",
+        "restless",
+        "spacious",
+        "simplify",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "empty-boat",
+      "source_slug": "zhuang-tzu-giles",
+      "title": "The Empty Boat",
+      "content": "If a man is crossing a river and an empty boat collides with his own skiff, even though he be a bad-tempered man he will not become very angry.",
+      "content_type": "story",
+      "interpretation": "A lot of anger comes from the story that someone meant to hit you.",
+      "reflection_question": "What are you taking personally that may simply be collision, not attack?",
+      "practice_prompt": "Name one irritation and remove the word personal from it.",
+      "length_label": "medium",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "compassion",
+        "clarity",
+        "identity",
+        "angry",
+        "tense",
+        "practical",
+        "observe",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "usefulness-of-useless",
+      "source_slug": "zhuang-tzu-giles",
+      "title": "The Use of the Useless",
+      "content": "Everyone knows the usefulness of the useful, but no one knows the usefulness of the useless.",
+      "content_type": "aphorism",
+      "interpretation": "Not everything worthwhile needs to justify itself by efficiency.",
+      "reflection_question": "What in your life matters even when it is not productive?",
+      "practice_prompt": "Take one quiet minute with no goal and do not apologize for it.",
+      "length_label": "short",
+      "difficulty_level": "gentle",
+      "tag_names": [
+        "simplicity",
+        "presence",
+        "paradox",
+        "overwhelmed",
+        "disconnected",
+        "spacious",
+        "pause",
+        "quick"
+      ]
+    },
+    {
+      "slug": "fish-trap-meaning",
+      "source_slug": "zhuang-tzu-giles",
+      "title": "Beyond the Tool",
+      "content": "The fish trap exists because of the fish; once you've gotten the fish, you can forget the trap. Words exist because of meaning; once you've gotten the meaning, you can forget the words.",
+      "content_type": "aphorism",
+      "interpretation": "Sometimes the form has done its job. You do not need to keep clutching the tool.",
+      "reflection_question": "What method or story are you holding long after it stopped serving the point?",
+      "practice_prompt": "Write down one thing you can stop repeating today.",
+      "length_label": "medium",
+      "difficulty_level": "challenging",
+      "tag_names": [
+        "clarity",
+        "identity",
+        "paradox",
+        "searching",
+        "stuck",
+        "challenging",
+        "simplify",
+        "deep"
+      ]
+    },
+    {
+      "slug": "fasting-of-the-mind",
+      "source_slug": "zhuang-tzu-giles",
+      "title": "Listen Deeper",
+      "content": "Make your will one. Do not listen with your ears, but with your mind; do not listen with your mind, but with your spirit.",
+      "content_type": "passage",
+      "interpretation": "A noisy mind cannot hear much. You may need a quieter inner posture first.",
+      "reflection_question": "What changes when you stop collecting input and start listening underneath it?",
+      "practice_prompt": "Close your eyes and listen for the farthest sound you can hear.",
+      "length_label": "medium",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "stillness",
+        "clarity",
+        "presence",
+        "confused",
+        "searching",
+        "spacious",
+        "observe",
+        "deep"
+      ]
+    },
+    {
+      "slug": "perfect-man-no-self",
+      "source_slug": "zhuang-tzu-giles",
+      "title": "Less Self to Defend",
+      "content": "The perfect man has no self; the spiritual man has no merit; the true sage has no fame.",
+      "content_type": "aphorism",
+      "interpretation": "A lot of strain comes from protecting an image. Relief can begin there.",
+      "reflection_question": "What image of yourself is making this moment heavier than it needs to be?",
+      "practice_prompt": "For one breath, stop introducing yourself to yourself.",
+      "length_label": "short",
+      "difficulty_level": "challenging",
+      "tag_names": [
+        "identity",
+        "surrender",
+        "paradox",
+        "anxious",
+        "disconnected",
+        "challenging",
+        "soften",
+        "deep"
+      ]
+    },
+    {
+      "slug": "tree-good-for-nothing",
+      "source_slug": "zhuang-tzu-giles",
+      "title": "The Uncut Tree",
+      "content": "This tree is good for nothing, and that is why it has attained such a size.",
+      "content_type": "story",
+      "interpretation": "The parts of you that do not fit other people's use may be the parts that remain whole.",
+      "reflection_question": "What are you calling useless because it does not match someone else's measure?",
+      "practice_prompt": "Name one part of your life you can stop trying to justify.",
+      "length_label": "short",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "identity",
+        "trust",
+        "simplicity",
+        "lonely",
+        "stuck",
+        "poetic",
+        "pause",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "mind-not-outside-events",
+      "source_slug": "marcus-aurelius-long",
+      "title": "Where Your Power Is",
+      "content": "You have power over your mind - not outside events. Realize this, and you will find strength.",
+      "content_type": "quote",
+      "interpretation": "Your leverage is usually closer than your panic says it is.",
+      "reflection_question": "What is actually in your control in the next ten minutes?",
+      "practice_prompt": "List one thing you can influence and do only that first.",
+      "length_label": "short",
+      "difficulty_level": "gentle",
+      "tag_names": [
+        "clarity",
+        "discipline",
+        "trust",
+        "anxious",
+        "overwhelmed",
+        "practical",
+        "grounding",
+        "quick"
+      ]
+    },
+    {
+      "slug": "obstacle-becomes-way",
+      "source_slug": "marcus-aurelius-long",
+      "title": "Use the Obstacle",
+      "content": "The impediment to action advances action. What stands in the way becomes the way.",
+      "content_type": "aphorism",
+      "interpretation": "The difficulty may not be a detour. It may be the actual work.",
+      "reflection_question": "What if the thing blocking you is also the thing training you?",
+      "practice_prompt": "Name the obstacle and write one honest way to work with it.",
+      "length_label": "short",
+      "difficulty_level": "challenging",
+      "tag_names": [
+        "action",
+        "discipline",
+        "fear",
+        "stuck",
+        "anxious",
+        "direct",
+        "observe",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "little-needed-happy-life",
+      "source_slug": "marcus-aurelius-long",
+      "title": "Less Than You Think",
+      "content": "Very little is needed to make a happy life; it is all within yourself, in your way of thinking.",
+      "content_type": "quote",
+      "interpretation": "This moment may not need more stimulation. It may need less argument.",
+      "reflection_question": "What are you adding that does not actually help?",
+      "practice_prompt": "Put one unnecessary tab, task, or demand down for now.",
+      "length_label": "short",
+      "difficulty_level": "gentle",
+      "tag_names": [
+        "simplicity",
+        "balance",
+        "presence",
+        "overwhelmed",
+        "tired",
+        "gentle",
+        "simplify",
+        "quick"
+      ]
+    },
+    {
+      "slug": "river-of-time",
+      "source_slug": "marcus-aurelius-long",
+      "title": "The River Moves",
+      "content": "Time is a sort of river of passing events, and strong is its current.",
+      "content_type": "quote",
+      "interpretation": "Clinging to this exact moment will not stop it moving. It only makes the grip tighter.",
+      "reflection_question": "What would soften if you remembered that this, too, is moving?",
+      "practice_prompt": "Notice five things changing around you right now.",
+      "length_label": "short",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "impermanence",
+        "grief",
+        "presence",
+        "grieving",
+        "searching",
+        "poetic",
+        "observe",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "disturbed-by-opinions",
+      "source_slug": "epictetus-long",
+      "title": "The Added Story",
+      "content": "Men are disturbed not by things, but by the views which they take of them.",
+      "content_type": "quote",
+      "interpretation": "The event matters, but the story you pile onto it matters too.",
+      "reflection_question": "What part of this is fact, and what part is your interpretation?",
+      "practice_prompt": "Write two columns: what happened, and what you are telling yourself about it.",
+      "length_label": "short",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "clarity",
+        "discipline",
+        "identity",
+        "anxious",
+        "angry",
+        "direct",
+        "observe",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "wish-things-as-they-happen",
+      "source_slug": "epictetus-long",
+      "title": "Meet Reality First",
+      "content": "Do not seek for things to happen as you wish; but wish them to happen as they do happen, and you will go on well.",
+      "content_type": "quote",
+      "interpretation": "Peace often begins when reality gets more say than preference.",
+      "reflection_question": "What are you demanding from this moment that it cannot give?",
+      "practice_prompt": "Say: this is what is here; now what is the wisest next move?",
+      "length_label": "medium",
+      "difficulty_level": "challenging",
+      "tag_names": [
+        "surrender",
+        "trust",
+        "clarity",
+        "overwhelmed",
+        "tense",
+        "direct",
+        "grounding",
+        "deep"
+      ]
+    },
+    {
+      "slug": "actor-in-drama",
+      "source_slug": "epictetus-long",
+      "title": "Play Your Part",
+      "content": "Remember that you are an actor in a drama, of such sort as the author chooses.",
+      "content_type": "quote",
+      "interpretation": "You do not control the whole script, but you do control how honestly you play your part.",
+      "reflection_question": "What role is actually yours here, and what role are you trying to steal?",
+      "practice_prompt": "Name your role in one sentence and stay inside it for the next task.",
+      "length_label": "medium",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "identity",
+        "discipline",
+        "trust",
+        "anxious",
+        "stuck",
+        "practical",
+        "grounding",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "first-say-what-you-would-be",
+      "source_slug": "epictetus-long",
+      "title": "Choose the Shape",
+      "content": "First say to yourself what you would be; and then do what you have to do.",
+      "content_type": "aphorism",
+      "interpretation": "Direction gets easier when you stop being vague about who you are trying to become.",
+      "reflection_question": "What kind of person are you practicing being in this situation?",
+      "practice_prompt": "Finish this sentence: in this moment, I want to be someone who...",
+      "length_label": "short",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "discipline",
+        "identity",
+        "action",
+        "stuck",
+        "searching",
+        "direct",
+        "observe",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "suffer-more-in-imagination",
+      "source_slug": "seneca-stewart",
+      "title": "Imagined Suffering",
+      "content": "We suffer more often in imagination than in reality.",
+      "content_type": "quote",
+      "interpretation": "The mind can rehearse pain far beyond what is actually here.",
+      "reflection_question": "What are you rehearsing that has not happened?",
+      "practice_prompt": "Take five slow breaths and name one thing that is actually okay.",
+      "length_label": "short",
+      "difficulty_level": "gentle",
+      "tag_names": [
+        "fear",
+        "clarity",
+        "presence",
+        "anxious",
+        "tense",
+        "grounding",
+        "breathe",
+        "quick"
+      ]
+    },
+    {
+      "slug": "craving-more-is-poverty",
+      "source_slug": "seneca-stewart",
+      "title": "Enough for Now",
+      "content": "It is not the man who has too little, but the man who craves more, that is poor.",
+      "content_type": "aphorism",
+      "interpretation": "Restlessness often comes from refusal of enough, not the absence of it.",
+      "reflection_question": "Where is more becoming a substitute for enough?",
+      "practice_prompt": "Name three things that are already enough for today.",
+      "length_label": "short",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "simplicity",
+        "balance",
+        "discipline",
+        "restless",
+        "overwhelmed",
+        "direct",
+        "pause",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "great-way-no-preferences",
+      "source_slug": "religion-of-the-samurai-nukariya",
+      "title": "No Preferences",
+      "content": "The Great Way is not difficult for those who have no preferences.",
+      "content_type": "aphorism",
+      "interpretation": "A tight grip on how this must feel can make the path harder than it is.",
+      "reflection_question": "What preference is adding friction to this moment?",
+      "practice_prompt": "For one minute, stop comparing this moment to a better one.",
+      "length_label": "short",
+      "difficulty_level": "moderate",
+      "tag_names": [
+        "surrender",
+        "stillness",
+        "paradox",
+        "restless",
+        "tense",
+        "spacious",
+        "soften",
+        "balanced"
+      ]
+    },
+    {
+      "slug": "see-into-your-own-nature",
+      "source_slug": "religion-of-the-samurai-nukariya",
+      "title": "Look Closer In",
+      "content": "If you wish to seek the Buddha, you ought to see into your own nature; your own nature is the Buddha.",
+      "content_type": "quote",
+      "interpretation": "Do not keep outsourcing what you most need to notice in yourself.",
+      "reflection_question": "What are you hoping someone else will tell you that you may need to see directly?",
+      "practice_prompt": "Close your eyes and ask: what am I avoiding noticing?",
+      "length_label": "medium",
+      "difficulty_level": "challenging",
+      "tag_names": [
+        "identity",
+        "clarity",
+        "presence",
+        "disconnected",
+        "searching",
+        "challenging",
+        "observe",
+        "deep"
+      ]
+    },
+    {
+      "slug": "mind-moves",
+      "source_slug": "religion-of-the-samurai-nukariya",
+      "title": "Mind Is Moving",
+      "content": "It is not the wind that moves, nor the flag that moves; it is your mind that moves.",
+      "content_type": "koan",
+      "interpretation": "Sometimes the agitation is not out there. It is the movement of your own mind.",
+      "reflection_question": "What are you blaming outside that is also happening inside?",
+      "practice_prompt": "Notice one thought moving through you without following it.",
+      "length_label": "short",
+      "difficulty_level": "challenging",
+      "tag_names": [
+        "clarity",
+        "identity",
+        "stillness",
+        "angry",
+        "restless",
+        "challenging",
+        "observe",
+        "deep"
+      ]
+    },
+    {
+      "slug": "special-transmission",
+      "source_slug": "religion-of-the-samurai-nukariya",
+      "title": "Beyond the Words",
+      "content": "A special transmission outside the Scriptures; no dependence upon words and letters; direct pointing to the soul of man; seeing into one's nature and the attainment of Buddhahood.",
+      "content_type": "passage",
+      "interpretation": "Reading about peace is not the same as looking directly at your own mind.",
+      "reflection_question": "Where are you substituting description for direct experience?",
+      "practice_prompt": "Put the phone down and feel your breath for thirty seconds.",
+      "length_label": "medium",
+      "difficulty_level": "challenging",
+      "tag_names": [
+        "presence",
+        "clarity",
+        "paradox",
+        "searching",
+        "disconnected",
+        "challenging",
+        "pause",
+        "deep"
+      ]
+    },
+    {
+      "slug": "spring-comes-grass-grows",
+      "source_slug": "religion-of-the-samurai-nukariya",
+      "title": "Grass Grows By Itself",
+      "content": "Sitting quietly, doing nothing, spring comes, and the grass grows of itself.",
+      "content_type": "quote",
+      "interpretation": "Not every necessary process needs your hand on it every second.",
+      "reflection_question": "What living process are you interrupting by checking on it too much?",
+      "practice_prompt": "Sit for one quiet minute and let something be unfinished.",
+      "length_label": "short",
+      "difficulty_level": "gentle",
+      "tag_names": [
+        "stillness",
+        "trust",
+        "impermanence",
+        "overwhelmed",
+        "restless",
+        "poetic",
+        "pause",
+        "quick"
+      ]
+    },
+    {
+      "slug": "when-hungry-eat",
+      "source_slug": "religion-of-the-samurai-nukariya",
+      "title": "One Thing At a Time",
+      "content": "When hungry, eat; when tired, sleep.",
+      "content_type": "aphorism",
+      "interpretation": "A scattered mind resists simple needs and then wonders why it feels off.",
+      "reflection_question": "What basic need are you skipping while trying to manage everything else?",
+      "practice_prompt": "Do one direct caring thing for your body right now.",
+      "length_label": "short",
+      "difficulty_level": "gentle",
+      "tag_names": [
+        "presence",
+        "simplicity",
+        "balance",
+        "tired",
+        "overwhelmed",
+        "practical",
+        "grounding",
+        "quick"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from_slug": "water-benefits-all",
+      "to_slug": "spring-comes-grass-grows",
+      "relationship_type": "related",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "muddy-water-settles",
+      "to_slug": "fasting-of-the-mind",
+      "relationship_type": "deeper",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "tiptoe-not-steady",
+      "to_slug": "when-hungry-eat",
+      "relationship_type": "related",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "knowing-not-know",
+      "to_slug": "fish-trap-meaning",
+      "relationship_type": "related",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "soft-overcomes-hard",
+      "to_slug": "obstacle-becomes-way",
+      "relationship_type": "contrast",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "empty-boat",
+      "to_slug": "disturbed-by-opinions",
+      "relationship_type": "related",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "usefulness-of-useless",
+      "to_slug": "craving-more-is-poverty",
+      "relationship_type": "contrast",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "perfect-man-no-self",
+      "to_slug": "actor-in-drama",
+      "relationship_type": "contrast",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "mind-not-outside-events",
+      "to_slug": "suffer-more-in-imagination",
+      "relationship_type": "related",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "wish-things-as-they-happen",
+      "to_slug": "great-way-no-preferences",
+      "relationship_type": "related",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "see-into-your-own-nature",
+      "to_slug": "special-transmission",
+      "relationship_type": "deeper",
+      "sort_order": 1
+    },
+    {
+      "from_slug": "mind-moves",
+      "to_slug": "disturbed-by-opinions",
+      "relationship_type": "same_mood",
+      "sort_order": 1
+    }
+  ],
+  "journeys": [
+    {
+      "slug": "finding-clarity",
+      "title": "Finding Clarity",
+      "description": "A short sequence for when the mind is noisy and certainty feels forced.",
+      "theme_focus": "clarity",
+      "estimated_minutes": 9
+    },
+    {
+      "slug": "letting-go",
+      "title": "Letting Go",
+      "description": "Three teachings for loosening pressure, preference, and grip.",
+      "theme_focus": "surrender",
+      "estimated_minutes": 8
+    },
+    {
+      "slug": "facing-fear",
+      "title": "Facing Fear",
+      "description": "A practical arc for naming fear, meeting it, and moving with it.",
+      "theme_focus": "fear",
+      "estimated_minutes": 10
+    },
+    {
+      "slug": "returning-to-stillness",
+      "title": "Returning to Stillness",
+      "description": "A small route back to quiet when everything feels loud.",
+      "theme_focus": "stillness",
+      "estimated_minutes": 8
+    }
+  ],
+  "journey_steps": [
+    {
+      "journey_slug": "finding-clarity",
+      "teaching_slug": "muddy-water-settles",
+      "step_number": 1,
+      "step_title": "Stop Stirring",
+      "prompt": "Begin by removing pressure from the problem."
+    },
+    {
+      "journey_slug": "finding-clarity",
+      "teaching_slug": "fasting-of-the-mind",
+      "step_number": 2,
+      "step_title": "Listen More Deeply",
+      "prompt": "Trade more input for better listening."
+    },
+    {
+      "journey_slug": "finding-clarity",
+      "teaching_slug": "knowing-not-know",
+      "step_number": 3,
+      "step_title": "Admit the Honest Limit",
+      "prompt": "End by making room for uncertainty instead of pretending it is gone."
+    },
+    {
+      "journey_slug": "letting-go",
+      "teaching_slug": "tiptoe-not-steady",
+      "step_number": 1,
+      "step_title": "Release Overreach",
+      "prompt": "Notice where striving is making you less stable."
+    },
+    {
+      "journey_slug": "letting-go",
+      "teaching_slug": "wish-things-as-they-happen",
+      "step_number": 2,
+      "step_title": "Meet What Is Here",
+      "prompt": "Practice letting reality go first."
+    },
+    {
+      "journey_slug": "letting-go",
+      "teaching_slug": "great-way-no-preferences",
+      "step_number": 3,
+      "step_title": "Loosen Preference",
+      "prompt": "See what softens when you stop insisting."
+    },
+    {
+      "journey_slug": "facing-fear",
+      "teaching_slug": "suffer-more-in-imagination",
+      "step_number": 1,
+      "step_title": "Name the Story",
+      "prompt": "Separate forecasted pain from present fact."
+    },
+    {
+      "journey_slug": "facing-fear",
+      "teaching_slug": "actor-in-drama",
+      "step_number": 2,
+      "step_title": "Find Your Part",
+      "prompt": "Return from global anxiety to your actual role."
+    },
+    {
+      "journey_slug": "facing-fear",
+      "teaching_slug": "obstacle-becomes-way",
+      "step_number": 3,
+      "step_title": "Work With It",
+      "prompt": "Turn the obstacle into the next step instead of a verdict."
+    },
+    {
+      "journey_slug": "returning-to-stillness",
+      "teaching_slug": "spring-comes-grass-grows",
+      "step_number": 1,
+      "step_title": "Be Quiet First",
+      "prompt": "Let one thing grow without your hands on it."
+    },
+    {
+      "journey_slug": "returning-to-stillness",
+      "teaching_slug": "water-benefits-all",
+      "step_number": 2,
+      "step_title": "Move Lower",
+      "prompt": "Choose usefulness over display."
+    },
+    {
+      "journey_slug": "returning-to-stillness",
+      "teaching_slug": "mind-not-outside-events",
+      "step_number": 3,
+      "step_title": "Return to What Is Yours",
+      "prompt": "End with the part of the moment you can actually guide."
+    }
+  ]
+}

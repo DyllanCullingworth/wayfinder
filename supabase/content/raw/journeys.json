@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "finding-clarity",
+    "title": "Finding Clarity",
+    "description": "A short sequence for when the mind is noisy and certainty feels forced.",
+    "theme_focus": "clarity",
+    "estimated_minutes": 9
+  },
+  {
+    "slug": "letting-go",
+    "title": "Letting Go",
+    "description": "Three teachings for loosening pressure, preference, and grip.",
+    "theme_focus": "surrender",
+    "estimated_minutes": 8
+  },
+  {
+    "slug": "facing-fear",
+    "title": "Facing Fear",
+    "description": "A practical arc for naming fear, meeting it, and moving with it.",
+    "theme_focus": "fear",
+    "estimated_minutes": 10
+  },
+  {
+    "slug": "returning-to-stillness",
+    "title": "Returning to Stillness",
+    "description": "A small route back to quiet when everything feels loud.",
+    "theme_focus": "stillness",
+    "estimated_minutes": 8
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "great-way-no-preferences",
+    "source_slug": "religion-of-the-samurai-nukariya",
+    "title": "No Preferences",
+    "content": "The Great Way is not difficult for those who have no preferences.",
+    "content_type": "aphorism",
+    "interpretation": "A tight grip on how this must feel can make the path harder than it is.",
+    "reflection_question": "What preference is adding friction to this moment?",
+    "practice_prompt": "For one minute, stop comparing this moment to a better one.",
+    "length_label": "short",
+    "difficulty_level": "moderate",
+    "tag_names": ["surrender", "stillness", "paradox", "restless", "tense", "spacious", "soften", "balanced"]
+  },
+  {
+    "slug": "see-into-your-own-nature",
+    "source_slug": "religion-of-the-samurai-nukariya",
+    "title": "Look Closer In",
+    "content": "If you wish to seek the Buddha, you ought to see into your own nature; your own nature is the Buddha.",
+    "content_type": "quote",
+    "interpretation": "Do not keep outsourcing what you most need to notice in yourself.",
+    "reflection_question": "What are you hoping someone else will tell you that you may need to see directly?",
+    "practice_prompt": "Close your eyes and ask: what am I avoiding noticing?",
+    "length_label": "medium",
+    "difficulty_level": "challenging",
+    "tag_names": ["identity", "clarity", "presence", "disconnected", "searching", "challenging", "observe", "deep"]
+  },
+  {
+    "slug": "mind-moves",
+    "source_slug": "religion-of-the-samurai-nukariya",
+    "title": "Mind Is Moving",
+    "content": "It is not the wind that moves, nor the flag that moves; it is your mind that moves.",
+    "content_type": "koan",
+    "interpretation": "Sometimes the agitation is not out there. It is the movement of your own mind.",
+    "reflection_question": "What are you blaming outside that is also happening inside?",
+    "practice_prompt": "Notice one thought moving through you without following it.",
+    "length_label": "short",
+    "difficulty_level": "challenging",
+    "tag_names": ["clarity", "identity", "stillness", "angry", "restless", "challenging", "observe", "deep"]
+  },
+  {
+    "slug": "special-transmission",
+    "source_slug": "religion-of-the-samurai-nukariya",
+    "title": "Beyond the Words",
+    "content": "A special transmission outside the Scriptures; no dependence upon words and letters; direct pointing to the soul of man; seeing into one's nature and the attainment of Buddhahood.",
+    "content_type": "passage",
+    "interpretation": "Reading about peace is not the same as looking directly at your own mind.",
+    "reflection_question": "Where are you substituting description for direct experience?",
+    "practice_prompt": "Put the phone down and feel your breath for thirty seconds.",
+    "length_label": "medium",
+    "difficulty_level": "challenging",
+    "tag_names": ["presence", "clarity", "paradox", "searching", "disconnected", "challenging", "pause", "deep"]
+  },
+  {
+    "slug": "spring-comes-grass-grows",
+    "source_slug": "religion-of-the-samurai-nukariya",
+    "title": "Grass Grows By Itself",
+    "content": "Sitting quietly, doing nothing, spring comes, and the grass grows of itself.",
+    "content_type": "quote",
+    "interpretation": "Not every necessary process needs your hand on it every second.",
+    "reflection_question": "What living process are you interrupting by checking on it too much?",
+    "practice_prompt": "Sit for one quiet minute and let something be unfinished.",
+    "length_label": "short",
+    "difficulty_level": "gentle",
+    "tag_names": ["stillness", "trust", "impermanence", "overwhelmed", "restless", "poetic", "pause", "quick"]
+  },
+  {
+    "slug": "when-hungry-eat",
+    "source_slug": "religion-of-the-samurai-nukariya",
+    "title": "One Thing At a Time",
+    "content": "When hungry, eat; when tired, sleep.",
+    "content_type": "aphorism",
+    "interpretation": "A scattered mind resists simple needs and then wonders why it feels off.",
+    "reflection_question": "What basic need are you skipping while trying to manage everything else?",
+    "practice_prompt": "Do one direct caring thing for your body right now.",
+    "length_label": "short",
+    "difficulty_level": "gentle",
+    "tag_names": ["presence", "simplicity", "balance", "tired", "overwhelmed", "practical", "grounding", "quick"]
+  }
+]
