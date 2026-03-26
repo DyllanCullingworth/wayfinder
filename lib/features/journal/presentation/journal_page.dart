@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/constants/app_constants.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/error_state.dart';
+import '../../../core/widgets/page_intro.dart';
 import '../../../core/widgets/section_header.dart';
 import '../../../core/widgets/teaching_preview_card.dart';
 import '../../../data/providers/app_providers.dart';
@@ -66,14 +68,10 @@ class _JournalPageState extends ConsumerState<JournalPage> {
     return ListView(
       padding: const EdgeInsets.fromLTRB(24, 18, 24, 120),
       children: [
-        Text(
-          'Journal',
-          style: Theme.of(context).textTheme.displaySmall,
-        ),
-        const SizedBox(height: 8),
-        Text(
-          'Write a little. Keep it honest and small.',
-          style: Theme.of(context).textTheme.bodyLarge,
+        PageIntro(
+          eyebrow: 'Reflection',
+          title: 'Journal',
+          subtitle: 'Write a little. Keep it honest and small.',
         ),
         const SizedBox(height: 24),
         bundle.when(
@@ -81,8 +79,10 @@ class _JournalPageState extends ConsumerState<JournalPage> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Today\'s prompt',
-                    style: Theme.of(context).textTheme.titleLarge),
+                Text(
+                  'Today\'s prompt',
+                  style: Theme.of(context).textTheme.titleLarge,
+                ),
                 const SizedBox(height: 10),
                 Text(
                   value?.primary.reflectionQuestion ??
@@ -96,6 +96,7 @@ class _JournalPageState extends ConsumerState<JournalPage> {
         ),
         const SizedBox(height: 12),
         AppCard(
+          backgroundColor: Theme.of(context).colorScheme.secondary.withValues(alpha: 0.08),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -113,23 +114,26 @@ class _JournalPageState extends ConsumerState<JournalPage> {
                 ),
               ),
               const SizedBox(height: 14),
-              DropdownButtonFormField<String>(
-                initialValue: _selectedMood,
-                decoration: const InputDecoration(labelText: 'Mood tag'),
-                items: [
-                  const DropdownMenuItem<String>(
-                    value: null,
-                    child: Text('No mood tag'),
-                  ),
-                  ...['overwhelmed', 'anxious', 'stuck', 'restless', 'grieving', 'angry']
-                      .map(
-                        (mood) => DropdownMenuItem<String>(
-                          value: mood,
-                          child: Text(mood),
+              const SectionHeader(
+                title: 'Mood tag',
+                subtitle: 'Optional. Use one if you want this entry easier to find later.',
+              ),
+              const SizedBox(height: 10),
+              Wrap(
+                spacing: 10,
+                runSpacing: 10,
+                children: AppConstants.moodTags
+                    .take(8)
+                    .map(
+                      (mood) => ChoiceChip(
+                        selected: _selectedMood == mood,
+                        label: Text(mood),
+                        onSelected: (_) => setState(
+                          () => _selectedMood = _selectedMood == mood ? null : mood,
                         ),
                       ),
-                ],
-                onChanged: (value) => setState(() => _selectedMood = value),
+                    )
+                    .toList(growable: false),
               ),
               const SizedBox(height: 16),
               ElevatedButton(
@@ -151,8 +155,10 @@ class _JournalPageState extends ConsumerState<JournalPage> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('Lightweight insight',
-                      style: Theme.of(context).textTheme.titleLarge),
+                  Text(
+                    'Lightweight insight',
+                    style: Theme.of(context).textTheme.titleLarge,
+                  ),
                   const SizedBox(height: 8),
                   Text('Most frequent mood: ${top.first.key} (${top.first.value})'),
                 ],
@@ -182,8 +188,15 @@ class _JournalPageState extends ConsumerState<JournalPage> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            if (entry.mood != null) Text(entry.mood!),
-                            const SizedBox(height: 8),
+                            if (entry.mood != null) ...[
+                              Text(
+                                entry.mood!,
+                                style: Theme.of(context).textTheme.labelMedium?.copyWith(
+                                  color: Theme.of(context).colorScheme.secondary,
+                                ),
+                              ),
+                              const SizedBox(height: 8),
+                            ],
                             Text(
                               entry.body,
                               maxLines: 5,
@@ -220,20 +233,25 @@ class _JournalPageState extends ConsumerState<JournalPage> {
             final available = items
                 .where((item) => item.teaching != null)
                 .toList(growable: false);
+            if (available.isEmpty) {
+              return const AppCard(
+                child: Text('Save a teaching to keep it close to your writing.'),
+              );
+            }
             return Column(
-            children: available
-                .take(2)
-                .map(
-                  (item) => Padding(
-                    padding: const EdgeInsets.only(bottom: 12),
-                    child: TeachingPreviewCard(
-                      teaching: item.teaching!,
-                      onOpen: () => context.push('/teachings/${item.teaching!.slug}'),
+              children: available
+                  .take(2)
+                  .map(
+                    (item) => Padding(
+                      padding: const EdgeInsets.only(bottom: 12),
+                      child: TeachingPreviewCard(
+                        teaching: item.teaching!,
+                        onOpen: () => context.push('/teachings/${item.teaching!.slug}'),
+                      ),
                     ),
-                  ),
-                )
-                .toList(growable: false),
-          );
+                  )
+                  .toList(growable: false),
+            );
           },
           loading: () => const SizedBox.shrink(),
           error: (error, stackTrace) => const SizedBox.shrink(),

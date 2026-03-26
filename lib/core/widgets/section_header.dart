@@ -26,8 +26,11 @@ class SectionHeader extends StatelessWidget {
             children: [
               Text(title, style: theme.textTheme.titleLarge),
               if (subtitle != null) ...[
-                const SizedBox(height: 4),
-                Text(subtitle!, style: theme.textTheme.bodyMedium),
+                const SizedBox(height: 6),
+                Text(
+                  subtitle!,
+                  style: theme.textTheme.bodyMedium,
+                ),
               ],
             ],
           ),

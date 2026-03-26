@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import '../../data/models/enums.dart';
 import '../../data/models/teaching.dart';
 import 'app_card.dart';
-import 'tag_chip_wrap.dart';
 
 class TeachingPreviewCard extends StatelessWidget {
   const TeachingPreviewCard({
@@ -28,33 +27,46 @@ class TeachingPreviewCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final themeTags = teaching.tags
-        .where((tag) => tag.tagType == TagType.theme)
-        .map((tag) => tag.name)
-        .toList(growable: false);
     final sourceLine = [
       teaching.source?.name,
       teaching.source?.workTitle,
     ].whereType<String>().where((value) => value.isNotEmpty).join(' / ');
+    final metaLine = [
+      teaching.source?.tradition,
+      teaching.lengthLabel.displayName,
+    ].whereType<String>().join(' · ');
 
     return AppCard(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          if (label != null) ...[
-            Text(label!, style: theme.textTheme.labelLarge),
+          if (label != null)
+            Text(
+              label!,
+              style: theme.textTheme.labelMedium?.copyWith(
+                color: theme.colorScheme.secondary,
+                letterSpacing: 0.9,
+              ),
+            ),
+          if (sourceLine.isNotEmpty) ...[
             const SizedBox(height: 10),
-          ],
-          if (sourceLine.isNotEmpty)
             Text(
               sourceLine,
-              style: theme.textTheme.bodyMedium?.copyWith(
+              style: theme.textTheme.labelMedium?.copyWith(
                 color: theme.colorScheme.secondary,
               ),
             ),
+          ],
+          if (metaLine.isNotEmpty) ...[
+            const SizedBox(height: 4),
+            Text(metaLine, style: theme.textTheme.bodyMedium),
+          ],
           if (teaching.title != null && teaching.title!.isNotEmpty) ...[
             const SizedBox(height: 8),
-            Text(teaching.title!, style: theme.textTheme.titleLarge),
+            Text(
+              teaching.title!,
+              style: theme.textTheme.titleLarge?.copyWith(height: 1.15),
+            ),
           ],
           const SizedBox(height: 14),
           Text(
@@ -63,8 +75,6 @@ class TeachingPreviewCard extends StatelessWidget {
             overflow: showFullContent ? null : TextOverflow.ellipsis,
             style: theme.textTheme.bodyLarge,
           ),
-          const SizedBox(height: 16),
-          TagChipWrap(tags: themeTags, limit: 4),
           if (onOpen != null || onSave != null || secondaryAction != null) ...[
             const SizedBox(height: 16),
             Wrap(

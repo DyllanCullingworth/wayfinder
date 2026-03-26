@@ -1,0 +1,11 @@
+{
+  "name": "wayfinder-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:bootstrap": "node tool/db_bootstrap.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}

@@ -11,23 +11,56 @@ const readJson = (name) =>
 
 const sources = readJson('sources.json');
 const tags = readJson('tags.json');
-const teachings = [
-  ...readJson('teachings_taoist.json'),
-  ...readJson('teachings_stoic.json'),
-  ...readJson('teachings_zen.json'),
-];
+const teachingFiles = fs
+  .readdirSync(rawDir)
+  .filter((name) => /^teachings_.*\.json$/.test(name))
+  .sort();
+const teachings = teachingFiles.flatMap((name) => readJson(name));
 const relationships = readJson('relationships.json');
 const journeys = readJson('journeys.json');
 const journeySteps = readJson('journey_steps.json');
 
 const sourceSlugs = new Set(sources.map((source) => source.slug));
 const tagNames = new Set(tags.map((tag) => tag.name));
-const teachingSlugs = new Set(teachings.map((teaching) => teaching.slug));
 const journeySlugs = new Set(journeys.map((journey) => journey.slug));
+const teachingSlugSet = new Set();
+
+for (const teaching of teachings) {
+  if (teachingSlugSet.has(teaching.slug)) {
+    throw new Error(`Duplicate teaching slug: ${teaching.slug}`);
+  }
+  teachingSlugSet.add(teaching.slug);
+}
+
+const teachingSlugs = teachingSlugSet;
 
 for (const teaching of teachings) {
   if (!sourceSlugs.has(teaching.source_slug)) {
     throw new Error(`Unknown source slug: ${teaching.source_slug}`);
+  }
+  if (!teaching.content?.trim()) {
+    throw new Error(`Teaching ${teaching.slug} is missing content`);
+  }
+  if (!teaching.interpretation?.trim()) {
+    throw new Error(`Teaching ${teaching.slug} is missing interpretation`);
+  }
+  if (!teaching.reflection_question?.trim()) {
+    throw new Error(`Teaching ${teaching.slug} is missing reflection_question`);
+  }
+  if (!teaching.practice_prompt?.trim()) {
+    throw new Error(`Teaching ${teaching.slug} is missing practice_prompt`);
+  }
+  if (!['quote', 'passage', 'story', 'koan', 'aphorism'].includes(teaching.content_type)) {
+    throw new Error(`Invalid content_type on teaching ${teaching.slug}`);
+  }
+  if (!['short', 'medium', 'long'].includes(teaching.length_label)) {
+    throw new Error(`Invalid length_label on teaching ${teaching.slug}`);
+  }
+  if (!['gentle', 'moderate', 'challenging'].includes(teaching.difficulty_level)) {
+    throw new Error(`Invalid difficulty_level on teaching ${teaching.slug}`);
+  }
+  if (!Array.isArray(teaching.tag_names) || teaching.tag_names.length === 0) {
+    throw new Error(`Teaching ${teaching.slug} is missing tag_names`);
   }
   for (const tagName of teaching.tag_names) {
     if (!tagNames.has(tagName)) {

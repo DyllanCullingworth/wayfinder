@@ -75,6 +75,58 @@
     "practice_prompt": "Do one direct caring thing for your body right now.",
     "length_label": "short",
     "difficulty_level": "gentle",
-    "tag_names": ["presence", "simplicity", "balance", "tired", "overwhelmed", "practical", "grounding", "quick"]
+    "tag_names": ["presence", "simplicity", "balance", "tired", "overwhelmed", "practical", "grounding", "simplify", "quick"]
+  },
+  {
+    "slug": "ordinary-mind-is-way",
+    "source_slug": "religion-of-the-samurai-nukariya",
+    "title": "Do Not Miss the Ordinary",
+    "content": "The ordinary mind, that is the Way.",
+    "content_type": "aphorism",
+    "interpretation": "You may not need a special state before you can meet this moment well.",
+    "reflection_question": "What ordinary thing in front of you are you overlooking because it does not feel dramatic enough?",
+    "practice_prompt": "Give your full attention to one simple task for thirty seconds.",
+    "length_label": "short",
+    "difficulty_level": "gentle",
+    "tag_names": ["presence", "simplicity", "clarity", "disconnected", "searching", "spacious", "observe", "balanced"]
+  },
+  {
+    "slug": "day-without-work-no-food",
+    "source_slug": "religion-of-the-samurai-nukariya",
+    "title": "Participation Matters",
+    "content": "A day without work is a day without food.",
+    "content_type": "aphorism",
+    "interpretation": "Steadiness comes from participating in your life, not standing outside it.",
+    "reflection_question": "What honest piece of work would help you feel back inside your own day?",
+    "practice_prompt": "Complete one concrete task before reaching for distraction.",
+    "length_label": "short",
+    "difficulty_level": "moderate",
+    "tag_names": ["discipline", "action", "balance", "stuck", "disconnected", "direct", "grounding", "simplify", "balanced"]
+  },
+  {
+    "slug": "original-face",
+    "source_slug": "religion-of-the-samurai-nukariya",
+    "title": "Before the Judgment",
+    "content": "Not thinking of good, not thinking of evil, at such a moment, what is your original face?",
+    "content_type": "koan",
+    "interpretation": "Before the usual sorting and judging begins, something quieter in you is already here.",
+    "reflection_question": "Who are you in this moment before your usual labels rush in?",
+    "practice_prompt": "For one breath, drop the evaluation and just notice yourself here.",
+    "length_label": "medium",
+    "difficulty_level": "challenging",
+    "tag_names": ["identity", "stillness", "paradox", "confused", "searching", "challenging", "observe", "deep"]
+  },
+  {
+    "slug": "empty-handed-spade-in-hands",
+    "source_slug": "religion-of-the-samurai-nukariya",
+    "title": "Already Carrying Something",
+    "content": "Empty-handed I go, and behold, the spade is in my hands.",
+    "content_type": "koan",
+    "interpretation": "Life may already be placing something useful in your hands while you still feel unprepared.",
+    "reflection_question": "What resource do you already have that you keep overlooking because it feels too plain?",
+    "practice_prompt": "Name one thing you can use right now instead of waiting for the ideal tool.",
+    "length_label": "medium",
+    "difficulty_level": "challenging",
+    "tag_names": ["paradox", "trust", "presence", "lonely", "searching", "poetic", "pause", "deep"]
   }
 ]

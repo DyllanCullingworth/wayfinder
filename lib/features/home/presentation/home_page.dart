@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/empty_state.dart';
 import '../../../core/widgets/error_state.dart';
+import '../../../core/widgets/page_intro.dart';
 import '../../../core/widgets/section_header.dart';
 import '../../../core/widgets/teaching_preview_card.dart';
 import '../../../data/models/continue_state.dart';
@@ -24,29 +25,18 @@ class HomePage extends ConsumerWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(24, 18, 24, 120),
       children: [
-        Row(
-          children: [
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    'Today',
-                    style: Theme.of(context).textTheme.displaySmall,
-                  ),
-                  const SizedBox(height: 8),
-                  Text(
-                    'One grounded teaching, one clear next step.',
-                    style: Theme.of(context).textTheme.bodyLarge,
-                  ),
-                ],
-              ),
+        PageIntro(
+          eyebrow: 'Wayfinder',
+          title: 'Today',
+          subtitle: 'One grounded teaching, one clear next step.',
+          trailing: IconButton(
+            style: IconButton.styleFrom(
+              backgroundColor:
+                  Theme.of(context).colorScheme.secondary.withValues(alpha: 0.12),
             ),
-            IconButton(
-              onPressed: () => context.push('/settings'),
-              icon: const Icon(Icons.tune_rounded),
-            ),
-          ],
+            onPressed: () => context.push('/settings'),
+            icon: const Icon(Icons.tune_rounded),
+          ),
         ),
         const SizedBox(height: 24),
         homeBundle.when(
@@ -122,6 +112,8 @@ class HomePage extends ConsumerWidget {
                   (journey) => Padding(
                     padding: const EdgeInsets.only(bottom: 12),
                     child: AppCard(
+                      backgroundColor:
+                          Theme.of(context).colorScheme.secondary.withValues(alpha: 0.08),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
@@ -133,7 +125,8 @@ class HomePage extends ConsumerWidget {
                           Text(journey.description),
                           const SizedBox(height: 14),
                           Text(
-                            '${journey.stepCount} steps / ${journey.estimatedMinutes ?? 5} minutes',
+                            '${journey.stepCount} steps · ${journey.estimatedMinutes ?? 5} minutes',
+                            style: Theme.of(context).textTheme.bodyMedium,
                           ),
                           const SizedBox(height: 16),
                           OutlinedButton(
@@ -162,6 +155,7 @@ class _HomeBundleSection extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -174,12 +168,13 @@ class _HomeBundleSection extends StatelessWidget {
         ),
         const SizedBox(height: 12),
         AppCard(
+          backgroundColor: theme.colorScheme.secondary.withValues(alpha: 0.07),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
-                'Interpretation',
-                style: Theme.of(context).textTheme.titleLarge,
+              const _InsightHeader(
+                title: 'Interpretation',
+                icon: Icons.menu_book_rounded,
               ),
               const SizedBox(height: 10),
               Text(bundle.primary.interpretation),
@@ -188,12 +183,13 @@ class _HomeBundleSection extends StatelessWidget {
         ),
         const SizedBox(height: 12),
         AppCard(
+          backgroundColor: theme.colorScheme.primary.withValues(alpha: 0.05),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
-                'Reflection',
-                style: Theme.of(context).textTheme.titleLarge,
+              const _InsightHeader(
+                title: 'Reflection',
+                icon: Icons.lightbulb_outline_rounded,
               ),
               const SizedBox(height: 10),
               Text(bundle.primary.reflectionQuestion),
@@ -202,12 +198,13 @@ class _HomeBundleSection extends StatelessWidget {
         ),
         const SizedBox(height: 12),
         AppCard(
+          backgroundColor: theme.colorScheme.secondary.withValues(alpha: 0.1),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
-                'Tiny practice',
-                style: Theme.of(context).textTheme.titleLarge,
+              const _InsightHeader(
+                title: 'Tiny practice',
+                icon: Icons.spa_outlined,
               ),
               const SizedBox(height: 10),
               Text(bundle.primary.practicePrompt),
@@ -253,6 +250,7 @@ class _ContinueCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return AppCard(
+      backgroundColor: Theme.of(context).colorScheme.primary.withValues(alpha: 0.05),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
@@ -271,6 +269,31 @@ class _ContinueCard extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+class _InsightHeader extends StatelessWidget {
+  const _InsightHeader({
+    required this.title,
+    required this.icon,
+  });
+
+  final String title;
+  final IconData icon;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Row(
+      children: [
+        Icon(icon, size: 18, color: theme.colorScheme.secondary),
+        const SizedBox(width: 8),
+        Text(
+          title,
+          style: theme.textTheme.titleLarge,
+        ),
+      ],
     );
   }
 }

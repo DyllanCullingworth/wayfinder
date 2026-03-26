@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/constants/app_constants.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/error_state.dart';
+import '../../../core/widgets/page_intro.dart';
 import '../../../core/widgets/section_header.dart';
 import '../../../core/widgets/teaching_preview_card.dart';
 import '../../../data/models/enums.dart';
@@ -43,21 +44,22 @@ class _GuidePageState extends ConsumerState<GuidePage> {
     return ListView(
       padding: const EdgeInsets.fromLTRB(24, 18, 24, 120),
       children: [
-        Text(
-          'Guide',
-          style: Theme.of(context).textTheme.displaySmall,
-        ),
-        const SizedBox(height: 8),
-        Text(
-          'Tell the app how the moment feels, and let it answer with something specific.',
-          style: Theme.of(context).textTheme.bodyLarge,
+        PageIntro(
+          eyebrow: 'Situational guidance',
+          title: 'Guide',
+          subtitle:
+              'Tell the app how the moment feels, and let it answer with something specific.',
         ),
         const SizedBox(height: 24),
         AppCard(
+          backgroundColor: Theme.of(context).colorScheme.secondary.withValues(alpha: 0.08),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const SectionHeader(title: 'How do you feel right now?'),
+              const SectionHeader(
+                title: 'How do you feel right now?',
+                subtitle: 'Start with the state that feels closest, not the perfect label.',
+              ),
               const SizedBox(height: 14),
               Wrap(
                 spacing: 10,
@@ -73,7 +75,10 @@ class _GuidePageState extends ConsumerState<GuidePage> {
                     .toList(growable: false),
               ),
               const SizedBox(height: 24),
-              const SectionHeader(title: 'Tone'),
+              const SectionHeader(
+                title: 'Tone',
+                subtitle: 'Optional. Use it to shape how direct or spacious the response feels.',
+              ),
               const SizedBox(height: 14),
               Wrap(
                 spacing: 10,
@@ -91,7 +96,10 @@ class _GuidePageState extends ConsumerState<GuidePage> {
                     .toList(growable: false),
               ),
               const SizedBox(height: 24),
-              const SectionHeader(title: 'Depth'),
+              const SectionHeader(
+                title: 'Depth',
+                subtitle: 'Quick keeps it light. Deep gives the teaching more room.',
+              ),
               const SizedBox(height: 14),
               SegmentedButton<PreferredDepth>(
                 segments: const [
@@ -142,6 +150,8 @@ class _GuidePageState extends ConsumerState<GuidePage> {
                 ),
                 const SizedBox(height: 12),
                 AppCard(
+                  backgroundColor:
+                      Theme.of(context).colorScheme.primary.withValues(alpha: 0.05),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
@@ -228,10 +238,10 @@ class _GuidePageState extends ConsumerState<GuidePage> {
                   const SizedBox(height: 12),
                   ...sessions.take(4).map(
                         (session) => Padding(
-                          padding: const EdgeInsets.only(bottom: 10),
+                          padding: const EdgeInsets.only(bottom: 8),
                           child: Text(
-                            '${session.selectedMood}'
-                            '${session.selectedTone == null ? '' : ' / ${session.selectedTone}'}',
+                            '${session.selectedMood}${session.selectedTone == null ? '' : ' / ${session.selectedTone}'}',
+                            style: Theme.of(context).textTheme.bodyMedium,
                           ),
                         ),
                       ),

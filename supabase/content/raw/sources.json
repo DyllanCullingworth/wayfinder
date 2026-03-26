@@ -52,5 +52,23 @@
     "description": "A public-domain early Zen overview that preserves older Zen sayings and formulas.",
     "tradition": "Zen",
     "source_url": "https://www.gutenberg.org/ebooks/5173"
+  },
+  {
+    "slug": "dhammapada-muller",
+    "name": "Dhammapada",
+    "author": "Traditionally attributed to the Buddhist canon",
+    "work_title": "Dhammapada, a Collection of Verses",
+    "description": "F. Max Muller's public-domain translation of the Dhammapada.",
+    "tradition": "Buddhist",
+    "source_url": "https://www.gutenberg.org/ebooks/2017"
+  },
+  {
+    "slug": "analects-legge",
+    "name": "The Analects of Confucius",
+    "author": "Confucius",
+    "work_title": "The Analects of Confucius",
+    "description": "James Legge's public-domain translation of the Analects.",
+    "tradition": "Confucian",
+    "source_url": "https://www.gutenberg.org/ebooks/3330"
   }
 ]

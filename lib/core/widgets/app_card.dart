@@ -4,7 +4,7 @@ class AppCard extends StatelessWidget {
   const AppCard({
     super.key,
     required this.child,
-    this.padding = const EdgeInsets.all(20),
+    this.padding = const EdgeInsets.all(18),
     this.backgroundColor,
   });
 
@@ -16,6 +16,7 @@ class AppCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Card(
       color: backgroundColor,
+      clipBehavior: Clip.antiAlias,
       child: Padding(
         padding: padding,
         child: child,

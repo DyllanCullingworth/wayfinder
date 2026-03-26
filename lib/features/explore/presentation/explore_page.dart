@@ -2,10 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/empty_state.dart';
 import '../../../core/widgets/error_state.dart';
+import '../../../core/widgets/page_intro.dart';
 import '../../../core/widgets/section_header.dart';
-import '../../../core/widgets/tag_chip_wrap.dart';
 import '../../../core/widgets/teaching_preview_card.dart';
 import '../../../data/models/enums.dart';
 import '../../../data/models/teaching.dart';
@@ -75,6 +76,27 @@ class _ExplorePageState extends ConsumerState<ExplorePage> {
     });
   }
 
+  int get _activeFilterCount {
+    final queryCount = _searchController.text.trim().isEmpty ? 0 : 1;
+    return queryCount +
+        _themes.length +
+        _moods.length +
+        _tones.length +
+        (_sourceSlug == null ? 0 : 1) +
+        (_length == null ? 0 : 1);
+  }
+
+  void _clearFilters() {
+    setState(() {
+      _searchController.clear();
+      _themes.clear();
+      _moods.clear();
+      _tones.clear();
+      _sourceSlug = null;
+      _length = null;
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     final catalog = ref.watch(catalogProvider);
@@ -96,107 +118,136 @@ class _ExplorePageState extends ConsumerState<ExplorePage> {
         return ListView(
           padding: const EdgeInsets.fromLTRB(24, 18, 24, 120),
           children: [
-            Text(
-              'Explore',
-              style: Theme.of(context).textTheme.displaySmall,
-            ),
-            const SizedBox(height: 8),
-            Text(
-              'Search, filter, and browse by theme, mood, source, tone, and length.',
-              style: Theme.of(context).textTheme.bodyLarge,
+            PageIntro(
+              eyebrow: 'Deep browsing',
+              title: 'Explore',
+              subtitle:
+                  'Search, filter, and browse by theme, mood, source, tone, and length.',
             ),
             const SizedBox(height: 18),
-            TextField(
-              controller: _searchController,
-              onChanged: (_) => setState(() {}),
-              decoration: const InputDecoration(
-                hintText: 'Search passages, interpretations, or tags',
-                prefixIcon: Icon(Icons.search_rounded),
+            AppCard(
+              backgroundColor:
+                  Theme.of(context).colorScheme.secondary.withValues(alpha: 0.08),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  TextField(
+                    controller: _searchController,
+                    onChanged: (_) => setState(() {}),
+                    decoration: const InputDecoration(
+                      hintText: 'Search passages, interpretations, or tags',
+                      prefixIcon: Icon(Icons.search_rounded),
+                    ),
+                  ),
+                  const SizedBox(height: 16),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: DropdownButtonFormField<String>(
+                          initialValue: _sourceSlug,
+                          decoration: const InputDecoration(labelText: 'Source'),
+                          items: [
+                            const DropdownMenuItem<String>(
+                              value: null,
+                              child: Text('All sources'),
+                            ),
+                            ...catalogData.sources.map(
+                              (source) => DropdownMenuItem<String>(
+                                value: source.slug,
+                                child: Text(source.name),
+                              ),
+                            ),
+                          ],
+                          onChanged: (value) => setState(() => _sourceSlug = value),
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: DropdownButtonFormField<LengthLabel>(
+                          initialValue: _length,
+                          decoration: const InputDecoration(labelText: 'Length'),
+                          items: [
+                            const DropdownMenuItem<LengthLabel>(
+                              value: null,
+                              child: Text('Any length'),
+                            ),
+                            ...LengthLabel.values.map(
+                              (length) => DropdownMenuItem<LengthLabel>(
+                                value: length,
+                                child: Text(length.displayName),
+                              ),
+                            ),
+                          ],
+                          onChanged: (value) => setState(() => _length = value),
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 18),
+                  Row(
+                    children: [
+                      Text(
+                        'Filters',
+                        style: Theme.of(context).textTheme.titleLarge,
+                      ),
+                      const Spacer(),
+                      if (_activeFilterCount > 0)
+                        TextButton(
+                          onPressed: _clearFilters,
+                          child: const Text('Clear all'),
+                        ),
+                    ],
+                  ),
+                  const SizedBox(height: 10),
+                  const SectionHeader(title: 'Theme'),
+                  const SizedBox(height: 10),
+                  Wrap(
+                    spacing: 10,
+                    runSpacing: 10,
+                    children: themeOptions
+                        .map(
+                          (option) => FilterChip(
+                            selected: _themes.contains(option.toLowerCase()),
+                            label: Text(option),
+                            onSelected: (_) => _toggleFilter(_themes, option.toLowerCase()),
+                          ),
+                        )
+                        .toList(growable: false),
+                  ),
+                  const SizedBox(height: 18),
+                  const SectionHeader(title: 'Mood'),
+                  const SizedBox(height: 10),
+                  Wrap(
+                    spacing: 10,
+                    runSpacing: 10,
+                    children: moodOptions
+                        .map(
+                          (option) => FilterChip(
+                            selected: _moods.contains(option.toLowerCase()),
+                            label: Text(option),
+                            onSelected: (_) => _toggleFilter(_moods, option.toLowerCase()),
+                          ),
+                        )
+                        .toList(growable: false),
+                  ),
+                  const SizedBox(height: 18),
+                  const SectionHeader(title: 'Tone'),
+                  const SizedBox(height: 10),
+                  Wrap(
+                    spacing: 10,
+                    runSpacing: 10,
+                    children: toneOptions
+                        .map(
+                          (option) => FilterChip(
+                            selected: _tones.contains(option.toLowerCase()),
+                            label: Text(option),
+                            onSelected: (_) => _toggleFilter(_tones, option.toLowerCase()),
+                          ),
+                        )
+                        .toList(growable: false),
+                  ),
+                ],
               ),
-            ),
-            const SizedBox(height: 18),
-            DropdownButtonFormField<String>(
-              initialValue: _sourceSlug,
-              decoration: const InputDecoration(labelText: 'Source'),
-              items: [
-                const DropdownMenuItem<String>(
-                  value: null,
-                  child: Text('All sources'),
-                ),
-                ...catalogData.sources.map(
-                  (source) => DropdownMenuItem<String>(
-                    value: source.slug,
-                    child: Text(source.name),
-                  ),
-                ),
-              ],
-              onChanged: (value) => setState(() => _sourceSlug = value),
-            ),
-            const SizedBox(height: 18),
-            DropdownButtonFormField<LengthLabel>(
-              initialValue: _length,
-              decoration: const InputDecoration(labelText: 'Length'),
-              items: [
-                const DropdownMenuItem<LengthLabel>(
-                  value: null,
-                  child: Text('Any length'),
-                ),
-                ...LengthLabel.values.map(
-                  (length) => DropdownMenuItem<LengthLabel>(
-                    value: length,
-                    child: Text(length.displayName),
-                  ),
-                ),
-              ],
-              onChanged: (value) => setState(() => _length = value),
-            ),
-            const SizedBox(height: 18),
-            const SectionHeader(title: 'Theme'),
-            const SizedBox(height: 10),
-            Wrap(
-              spacing: 10,
-              runSpacing: 10,
-              children: themeOptions
-                  .map(
-                    (option) => FilterChip(
-                      selected: _themes.contains(option.toLowerCase()),
-                      label: Text(option),
-                      onSelected: (_) => _toggleFilter(_themes, option.toLowerCase()),
-                    ),
-                  )
-                  .toList(growable: false),
-            ),
-            const SizedBox(height: 18),
-            const SectionHeader(title: 'Mood'),
-            const SizedBox(height: 10),
-            Wrap(
-              spacing: 10,
-              runSpacing: 10,
-              children: moodOptions
-                  .map(
-                    (option) => FilterChip(
-                      selected: _moods.contains(option.toLowerCase()),
-                      label: Text(option),
-                      onSelected: (_) => _toggleFilter(_moods, option.toLowerCase()),
-                    ),
-                  )
-                  .toList(growable: false),
-            ),
-            const SizedBox(height: 18),
-            const SectionHeader(title: 'Tone'),
-            const SizedBox(height: 10),
-            Wrap(
-              spacing: 10,
-              runSpacing: 10,
-              children: toneOptions
-                  .map(
-                    (option) => FilterChip(
-                      selected: _tones.contains(option.toLowerCase()),
-                      label: Text(option),
-                      onSelected: (_) => _toggleFilter(_tones, option.toLowerCase()),
-                    ),
-                  )
-                  .toList(growable: false),
             ),
             const SizedBox(height: 24),
             journeys.when(
@@ -208,10 +259,43 @@ class _ExplorePageState extends ConsumerState<ExplorePage> {
                     subtitle: 'Structured routes for returning to yourself.',
                   ),
                   const SizedBox(height: 10),
-                  TagChipWrap(
-                    tags: journeyItems.map((journey) => journey.title).toList(),
-                    limit: 5,
-                  ),
+                  ...journeyItems.take(3).map(
+                        (journey) => Padding(
+                          padding: const EdgeInsets.only(bottom: 12),
+                          child: AppCard(
+                            backgroundColor: Theme.of(context)
+                                .colorScheme
+                                .primary
+                                .withValues(alpha: 0.05),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  journey.title,
+                                  style: Theme.of(context).textTheme.titleMedium,
+                                ),
+                                const SizedBox(height: 8),
+                                Text(
+                                  journey.description,
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                ),
+                                const SizedBox(height: 12),
+                                Text(
+                                  '${journey.stepCount} steps · ${journey.estimatedMinutes ?? 5} min',
+                                  style: Theme.of(context).textTheme.bodyMedium,
+                                ),
+                                const SizedBox(height: 14),
+                                OutlinedButton(
+                                  onPressed: () =>
+                                      context.push('/journeys/${journey.slug}'),
+                                  child: const Text('Open journey'),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ),
                   const SizedBox(height: 24),
                 ],
               ),

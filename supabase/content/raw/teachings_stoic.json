@@ -10,7 +10,7 @@
     "practice_prompt": "List one thing you can influence and do only that first.",
     "length_label": "short",
     "difficulty_level": "gentle",
-    "tag_names": ["clarity", "discipline", "trust", "anxious", "overwhelmed", "practical", "grounding", "quick"]
+    "tag_names": ["clarity", "discipline", "trust", "anxious", "overwhelmed", "practical", "grounding", "simplify", "quick"]
   },
   {
     "slug": "obstacle-becomes-way",
@@ -75,7 +75,7 @@
     "practice_prompt": "Say: this is what is here; now what is the wisest next move?",
     "length_label": "medium",
     "difficulty_level": "challenging",
-    "tag_names": ["surrender", "trust", "clarity", "overwhelmed", "tense", "direct", "grounding", "deep"]
+    "tag_names": ["surrender", "trust", "clarity", "overwhelmed", "tense", "direct", "grounding", "observe", "deep"]
   },
   {
     "slug": "actor-in-drama",
@@ -88,7 +88,7 @@
     "practice_prompt": "Name your role in one sentence and stay inside it for the next task.",
     "length_label": "medium",
     "difficulty_level": "moderate",
-    "tag_names": ["identity", "discipline", "trust", "anxious", "stuck", "practical", "grounding", "balanced"]
+    "tag_names": ["identity", "discipline", "trust", "anxious", "stuck", "practical", "grounding", "observe", "balanced"]
   },
   {
     "slug": "first-say-what-you-would-be",
@@ -128,5 +128,135 @@
     "length_label": "short",
     "difficulty_level": "moderate",
     "tag_names": ["simplicity", "balance", "discipline", "restless", "overwhelmed", "direct", "pause", "balanced"]
+  },
+  {
+    "slug": "waste-no-more-time",
+    "source_slug": "marcus-aurelius-long",
+    "title": "Be One",
+    "content": "Waste no more time arguing what a good man should be. Be one.",
+    "content_type": "aphorism",
+    "interpretation": "Clarity sometimes means ending the debate and moving your life one inch closer to the answer.",
+    "reflection_question": "What small action would look more honest than more discussion right now?",
+    "practice_prompt": "Do one thing today that matches the person you say you want to be.",
+    "length_label": "short",
+    "difficulty_level": "moderate",
+    "tag_names": ["action", "discipline", "identity", "stuck", "searching", "direct", "grounding", "simplify", "quick"]
+  },
+  {
+    "slug": "soul-dyed-with-thoughts",
+    "source_slug": "marcus-aurelius-long",
+    "title": "What You Rehearse Stays",
+    "content": "The soul becomes dyed with the colour of its thoughts.",
+    "content_type": "aphorism",
+    "interpretation": "What you keep repeating inwardly starts tinting your whole day.",
+    "reflection_question": "What thought has been colouring you more than it deserves?",
+    "practice_prompt": "Interrupt one repeating thought with one cleaner sentence.",
+    "length_label": "short",
+    "difficulty_level": "moderate",
+    "tag_names": ["clarity", "identity", "presence", "anxious", "tired", "direct", "observe", "balanced"]
+  },
+  {
+    "slug": "best-revenge-not-alike",
+    "source_slug": "marcus-aurelius-long",
+    "title": "Do Not Become It",
+    "content": "The best way of avenging thyself is not to become like the wrong-doer.",
+    "content_type": "aphorism",
+    "interpretation": "Someone else's behavior does not need to choose your character for you.",
+    "reflection_question": "What would it look like to stay clean in yourself here?",
+    "practice_prompt": "Before reacting, ask what version of you this response would strengthen.",
+    "length_label": "short",
+    "difficulty_level": "moderate",
+    "tag_names": ["compassion", "discipline", "identity", "angry", "tense", "direct", "soften", "balanced"]
+  },
+  {
+    "slug": "look-within-fountain",
+    "source_slug": "marcus-aurelius-long",
+    "title": "Dig Here",
+    "content": "Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig.",
+    "content_type": "quote",
+    "interpretation": "You may not be as empty as this mood says you are. Some steadiness has to be uncovered, not imported.",
+    "reflection_question": "What good resource in you have you stopped trusting because you have not paused long enough to reach it?",
+    "practice_prompt": "Sit quietly and name one inner quality that is still available.",
+    "length_label": "medium",
+    "difficulty_level": "gentle",
+    "tag_names": ["clarity", "trust", "presence", "disconnected", "searching", "gentle", "observe", "deep"]
+  },
+  {
+    "slug": "no-man-is-free",
+    "source_slug": "epictetus-long",
+    "title": "Freedom Starts Near",
+    "content": "No man is free who is not master of himself.",
+    "content_type": "aphorism",
+    "interpretation": "Real freedom is not doing whatever you feel. It is not being dragged by every feeling.",
+    "reflection_question": "What reaction is pulling you around more than you want to admit?",
+    "practice_prompt": "Wait one extra breath before your next automatic move.",
+    "length_label": "short",
+    "difficulty_level": "challenging",
+    "tag_names": ["discipline", "identity", "action", "anxious", "stuck", "direct", "grounding", "pause", "balanced"]
+  },
+  {
+    "slug": "be-content-thought-foolish",
+    "source_slug": "epictetus-long",
+    "title": "Let Improvement Look Plain",
+    "content": "If you would improve, be content to be thought foolish and stupid.",
+    "content_type": "aphorism",
+    "interpretation": "Growth usually costs some image maintenance. Looking polished is not the same as getting freer.",
+    "reflection_question": "Where is your need to look impressive blocking a simpler, truer move?",
+    "practice_prompt": "Do one useful thing today without trying to make it look clever.",
+    "length_label": "short",
+    "difficulty_level": "challenging",
+    "tag_names": ["identity", "discipline", "fear", "anxious", "searching", "challenging", "soften", "deep"]
+  },
+  {
+    "slug": "difficulties-show-man",
+    "source_slug": "epictetus-long",
+    "title": "Pressure Reveals",
+    "content": "Difficulties are things that show a man what he is.",
+    "content_type": "aphorism",
+    "interpretation": "Pressure does not only block you. It also tells the truth about your current footing.",
+    "reflection_question": "What is this difficulty showing you about the way you are meeting life right now?",
+    "practice_prompt": "Name the quality this moment is asking you to practice.",
+    "length_label": "short",
+    "difficulty_level": "moderate",
+    "tag_names": ["discipline", "fear", "clarity", "stuck", "overwhelmed", "direct", "observe", "balanced"]
+  },
+  {
+    "slug": "separate-day-separate-life",
+    "source_slug": "seneca-stewart",
+    "title": "Use This Day As a Life",
+    "content": "Begin at once to live, and count each separate day as a separate life.",
+    "content_type": "quote",
+    "interpretation": "You do not need a total life plan to meet this day well.",
+    "reflection_question": "If today were a whole life in miniature, what would matter most in it?",
+    "practice_prompt": "Choose one thing that would make today feel honestly lived.",
+    "length_label": "medium",
+    "difficulty_level": "moderate",
+    "tag_names": ["impermanence", "action", "presence", "tired", "searching", "direct", "pause", "balanced"]
+  },
+  {
+    "slug": "suffers-before-necessary",
+    "source_slug": "seneca-stewart",
+    "title": "Stop Paying Early",
+    "content": "He suffers more than necessary, who suffers before it is necessary.",
+    "content_type": "aphorism",
+    "interpretation": "Anticipated pain can drain you long before anything actually happens.",
+    "reflection_question": "What are you already carrying that has not yet arrived?",
+    "practice_prompt": "Bring your attention back to what is here, not what may be here later.",
+    "length_label": "short",
+    "difficulty_level": "gentle",
+    "tag_names": ["fear", "clarity", "presence", "anxious", "tense", "gentle", "breathe", "quick"]
+  },
+  {
+    "slug": "life-is-long-if-used",
+    "source_slug": "seneca-stewart",
+    "title": "Use the Life You Have",
+    "content": "Life is long, if one knows how to use it.",
+    "content_type": "aphorism",
+    "interpretation": "The problem is often not only time. It is leakage, scattering, and postponement.",
+    "reflection_question": "Where is your time going that your life does not actually want to keep funding?",
+    "practice_prompt": "Remove one pointless drain from the next hour.",
+    "length_label": "short",
+    "difficulty_level": "moderate",
+    "tag_names": ["discipline", "simplicity", "clarity", "overwhelmed", "tired", "practical", "simplify", "balanced"]
   }
 ]
